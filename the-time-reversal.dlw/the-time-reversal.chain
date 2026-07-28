@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1781
+slug  : the-time-reversal
+seal  : fc3bfab66532f84d77c98fe5a4c979e1918e08be69ebe27af63b7922b54ddfe4
+prev  : a68897505e77aff044412df1b3cad464773ed870280e36e558c9c5a0a432967b
+link  : 7d7dd8d84b8a0c9d91ae62d609ad4f91d3c14ba37cf96a65616383c24e9859bb
+head  : 7d7dd8d84b8a0c9d91ae62d609ad4f91d3c14ba37cf96a65616383c24e9859bb
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
